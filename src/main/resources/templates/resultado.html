@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado</title>
+</head>
+<body>
+
+<h1>Resultado Final</h1>
+
+<h2 th:text="'Nome do aluno: ' + ${nome}"></h2>
+
+<h2 th:text="'Valor total gasto no ano: ' + ${total} + ' W'"></h2>
+
+<h2 th:text="'Mês com maior consumo: ' + ${mesMaior}"></h2>
+
+<h2 th:text="'Mês com menor consumo: ' + ${mesMenor}"></h2>
+
+</body>
+</html>
